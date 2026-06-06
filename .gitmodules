@@ -1,0 +1,12 @@
+[submodule "submodule/xzs603-books"]
+	path = submodule/xzs603-books
+	url = git@github.com:xzs603/books.git
+[submodule "submodule/suiran17-Book-1"]
+	path = submodule/suiran17-Book-1
+	url = git@github.com:suiran17/Book-1.git
+[submodule "submodule/Bcupwater-books"]
+	path = submodule/Bcupwater-books
+	url = git@github.com:Bcupwater/books.git
+[submodule "submodule/rmlzy-my-ebook"]
+	path = submodule/rmlzy-my-ebook
+	url = git@github.com:rmlzy/my-ebook.git
